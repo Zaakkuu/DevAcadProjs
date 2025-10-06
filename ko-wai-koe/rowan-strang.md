@@ -1,0 +1,1 @@
+I grew up in Christchurch, My family are from Christchurch and Nelson. My name is Rowan Strang

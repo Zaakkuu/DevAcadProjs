@@ -1,0 +1,1 @@
+Hi, my name is Freddie and I have enjoyed playing with computers for most of my life. I've been working in IT for about 10 years but never done any professional programming (just recreational). I like playing a few select video games and going for walks in the bush.

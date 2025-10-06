@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;400;700&display=swap');
+
+body {
+  background: url('https://www.transparenttextures.com/patterns/stardust.png'),
+    #3d0b4b;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  font-family: 'Rubik Glitch', system-ui;
+  text-align: center;
+  color: #ffffff;
+  padding-bottom: 20px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  width: 220px;
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.2); /* translucent glass look */
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(8px);
+  text-align: center;
+  color: #fff;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 150px;
+  height: auto;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+}
+
+.card p {
+  font-size: 14px;
+}

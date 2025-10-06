@@ -1,0 +1,244 @@
+mkdir = make folder (followed by name)
+explorer.exe in terminal opens user folder 
+ls lists all files in the current corking directory 
+ls -la shows hidden files aswell
+rm is remove (file or text or somehting individual)
+rm -rf for removing folder
+cd = change direcorty, for chanigng from folder to folder 
+. singular fullstop is represting the folder currently active
+.. two means it is the layer above the current/active one 
+touch = make file (individual) 
+cat = read out contents of file (like a txt file)   
+explorer.exe (blank) = open explorer to the place i want it . being the active file
+
+GIT STUFF --
+ ~/workplace/sprint-1-git-test (main)
+ Main is the main git line, a red circle next to main means unsaved changes.
+ git add = stage all files for commit
+ -A = means all 
+ -m = message inside "quote marks"
+ commit saves a snapshot of git repisitoy and can save a message with it
+ git push = send code to remote repisitoy (git hub). Do after commit 
+ git pull = PULL from remote repisitory (github) 
+ git branch (name) = creates a new branch 
+ git checkout (branch) = switch from main/active to (branch)
+ git status = status report
+ git clone [the url for a repository] - Copy an existing repository
+ git init = turn the current folder into a git
+git checkout -b (branchname) = Create and checkout branch
+git branch = see local branches 
+git branch -a = to see local and remote branches 
+git remote -v = shows remotes
+
+HTML Basics --
+
+DOCTYPE html = required first line
+html = root element wraps all  HTML content
+head = metadata (title, links, scripts)
+body = visible page content
+div = simple universal organiser
+
+Structural Tags
+h1 to h6 = heading levels
+p = paragraph
+div = block container
+span = inline container
+br = line break (self-closing)
+hr = horizontal rule (self-closing)
+
+Text Formatting
+strong = bold text
+em = italicized text
+u = underlined text
+s = strikethrough text
+
+Links & Media
+a = anchor (requires href attribute)
+img = image (requires src and alt attributes)
+
+Attributes
+href = link destination (URL or #id)
+href="#" = creates a dead link 
+src = file path for images/scripts
+alt = alternative text for images
+id = unique element identifier
+class = reusable element classifier
+style = inline CSS styling
+target = used to specify where to open a linked document to. is usually _blank, to open in new tab or _self (default) for same tab.
+
+Anchor Types
+Absolute URL: href="https://example.com"
+Relative path: href="pages/about.html"
+Page anchor: href="#section-id"
+you can also put anchors interuppting text to add a link in a text body like <p> hi <a target=$ href=$> hi im link </a>
+
+ul = unordered list (bullet point)
+li = list element
+
+ol= orderered list (numebred)
+li = list element
+
+input = create user input box (attributed with type, placeholder) void element (no /input)
+you can get information back from inputs by nesting it in a form with an action attribute that 
+button type="submit" = button to submit instead of used pressing enter
+required (attribute for input) = makes input required for submission (resonably necessary)
+radio is a type of input that the user can only give one answer out of multiple quesitons like tick a box out of a couple
+checkbox is another type of input attribute to make checkbox 
+put both radio and checkbox in individual labels with their own "for = name" attribute to help auto assist systems
+value (attribute for input) = gives back end server recieveing data from a form easier way to identify the users responses 
+
+padding can be done in one line by following the codes sequence like a clocks padding: ↑px →px ↓px ←px
+websites read !important>inline>id>css 
+
+JS STUFF
+
+
+
+
+The For Loop
+
+The for statement creates a loop with 3 optional expressions:
+for (expression 1; expression 2; expression 3) {
+  // code block to be executed
+}
+
+Expression 1 is executed (one time) before the execution of the code block.
+
+Expression 2 defines the condition for executing the code block.
+
+Expression 3 is executed (every time) after the code block has been executed.
+
+
+
+
+ switch(expression) {
+  case x:
+    // code block
+    break;
+  case y:
+    // code block
+    break;
+  default:
+    // code block
+}
+
+This is how it works:
+
+    The switch expression is evaluated once.
+    The value of the expression is compared with the values of each case.
+    If there is a match, the associated block of code is executed.
+    If there is no match, the default code block is executed.
+
+
+
+
+if (else)
+
+If time is less than 10:00, create a "Good morning" greeting, if not, but time is less than 20:00, create a "Good day" greeting, otherwise a "Good evening":
+if (time < 10) {
+  greeting = "Good morning";
+} else if (time < 20) {
+  greeting = "Good day";
+} else {
+  greeting = "Good evening";
+}
+
+
+BOO leans "ahhh"
+
+          x=5
+
+Not equal to 	(x == 8) 	false
+Unequal to 	(x != 8) 	true
+Greater than 	(x > 8) 	false
+Less than 	(x < 8) 	true
+
+
+
+
+function rules 
+
+// code here can NOT use carName
+
+function myFunction() {
+  let carName = "Volvo";
+  // code here CAN use carName
+}
+
+// code here can NOT use carName 
+
+
+
+let can be reassigned
+
+const cannot be reassigned (does not prevent mutation)
+
+Objects and Arrays are mutable data types - they can be changed after being created
+
+functions are reusable chuncks of code 
+Anatomy:
+Name=myFunction
+parameters: a, b
+return value: return value
+side effetcts console.log a, b
+invocation: myFunction('hello', 'world')
+Arguments: 'Hello','world'
+_______________________________________________
+function myFunction(a, b) {
+  return 'return value'
+}
+
+const result = myFunction('hello', 'world')
+_______________________________________________
+
+OBJECT NOTATION
+'.' notation
+'[]' notation
+'{}' notation (object literal)
+'...' notation (spread/rest)
+':' notation (key-value pairs)
+
+
+
+TYPESCRIPT STUFF
+',' notation (separates properties)
+
+
+erver.get(): Creates HTTP GET route handlers in Express
+  - req.params.id: Accesses URL path parameters (e.g., /artwork/:id)
+  - res.json(): Sends JSON response to client
+  - Route patterns: Using :id syntax for dynamic URL segments
+
+  Frontend-Backend Communication
+
+  - API endpoints: How frontend makes requests to backend routes
+  - useQuery: React Query hook for data fetching and caching
+  - Status codes: 200 for success, 404 for not found
+
+  Data Handling
+
+  - array.find(): Searches array for matching element
+  - parseInt(): Converts string parameters to numbers
+  - JSON responses: Structured data format for API communication
+
+  Testing & Development
+
+  - supertest: Library for testing HTTP endpoints
+  - Postman: Tool for manual API testing
+  - WAVE extension: Accessibility testing tool
+  - Error handling: Checking if data exists before responding
+
+
+CONVERTING JS TO DBML
+
+// Knex.js
+table.increments('id').primary()
+/* DBML */
+id integer [pk, increment]
+
+Knex approach:
+table.integer('ticket_id').references('tickets.id')  // Column + relationship together
+
+DBML approach:
+ticket_id integer                    // Just the column
+Ref: luggage.ticket_id > tickets.id  // Relationship defined separately

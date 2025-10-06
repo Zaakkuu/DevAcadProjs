@@ -1,0 +1,1 @@
+My name is Oliver Macro. I was born in High Wycombe, England, however spent my childhood in Howick/Bucklands Beach, coastal suburbs of Eastern Auckland. My fathers father is of Scottish descent, my fathers mother Irish, my mothers father Welsh, and my mothers mother a line of Slavic Jews.

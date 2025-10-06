@@ -1,0 +1,49 @@
+    What's the difference between Git and GitHub?
+Git is the language, Git hub is the website that language is shared/stored on
+
+    Can you think of an analogy to describe them?
+Spanish and spain / language and country
+
+    Do you think you would still remember the difference a week from now if you didn't revisit the material?
+Yes I am familiar with both
+
+    Did you stick to the timebox suggestions? If not, why not?
+I watched josephs video and coded alongside him with some of my one twists, and paused the video when i thought I could work ahead and then see if i got it right.
+
+     What are the two different ways of creating a new git repository?
+Through git and locally through your own pc
+     How would you rate your understanding of everything you just did on a scale of 1-10?
+7 or 8
+
+     What part is the most confusing still
+probably greating a repository on GitHub and being able to clone it 
+
+     How would you describe stage and commit to your non-tech-savvy friend?
+Stage and commit are two different stages of a file, staging is when a file is still being worked on and changes haven't been saved, Commit is the you save the prepared changed in a new version.
+
+    What is main?
+Main is the branch that holds the remote version of a project, you make branches off of it and then update them into the main branch
+
+    Why create a branch?
+Branches are created to have multiple people working on the same project but not being immediately effected by others changes.
+
+    What commands do you use to interact with branches? How do you create them and switch them?
+git checkout -b (branchname) = Create and checkout branch
+git branch = see local branches 
+git branch -a = to see local and remote branches 
+
+### What are some examples of when you would fork?
+When you want to introduce new ideas to someone elses project or divert from the original branch's goal and create a branch that runs parallel with the main rather than rejoining 
+
+
+
+### Did you have any moments where it all clicked? What clicked?
+Git made sense after i used when merging/pulling. Seeing the code going from being limited to local files and it actually communicating remotely with a server kinda made it click.
+
+
+### Reflect on this activity. When did you feel frustrated?
+Creating a repo with to MIT liscence then having to delete the repo and make another.
+
+
+### If you didn't already know that this is the way websites are made, was it what you pictured? How does the reality of this process differ from your preconceptions?
+Ive used html before and i think its really cool that text dictates images. 

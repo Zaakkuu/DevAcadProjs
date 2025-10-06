@@ -1,0 +1,1 @@
+Spent a lot of years growing up in a state called Kedah in Malaysia known as "rice bowl" because it accounts for about half of Malaysia's total production of rice (TIL I just googled it). Kedah is also where my family is from both my mom and dad's side of the family. And my name is Evareesa, nice to meet you! :) 

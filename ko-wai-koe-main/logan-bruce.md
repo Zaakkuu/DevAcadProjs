@@ -1,0 +1,1 @@
+Hey everyone my names Logan and I have done a little bit of coding in the past but looking to take that skillset to the next level. Im based on the hibiscus coast just north of auckland, Me and my family are all born an raised from New Zealand also and I really look forward to meeting everyone and having a great time doing this course

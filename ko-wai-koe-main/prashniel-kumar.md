@@ -1,0 +1,1 @@
+# Hi, my name is Prashniel Kumar but I prefer people call me Prash. I was born and raised in Auckland but my parents migrated here form Fiji.

@@ -1,0 +1,1 @@
+I consider Otepoti to be my home, but grew up in Hawkes Bay. My family have been in New Zealand for multiple generations, but originally from Orkney, and the North of England. My name is Gabriel Thomas Arthur Rawcliffe

@@ -1,0 +1,3 @@
+Kia ora e hoa maa! 
+My name is David (29). I live in Wellington, although originally I'm from Putaaruru in the mighty Waikato. I originally moved here to do my masters in international relations, then work in the public sector, which I did... BUT I very quickly realised I wanted to change careers, which is why I'm here!
+I chose devacademy in particular because a bunch of my friends have either been through, or work with people who've been through, and they've all had really great things to say about it! 

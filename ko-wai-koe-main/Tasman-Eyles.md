@@ -1,0 +1,1 @@
+Hello, my name is Tasman Eyles. I have recently turned 17 (19th of march) and am super keen to ride this course out. I grew up in Wellington. Something to add is I am part maori, Ko Ngati Kahanganu te iwi. That comes from my mothers side, my dad is irish/scottish. 

@@ -1,0 +1,22 @@
+{
+  "name": "junktest",
+  "version": "1.0.0",
+  "main": "functionTest.js",
+  "scripts": {
+    "test": "vitest",
+    "start": "tsx ./firstTestt.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "start": "tsx firstTestt.js",
+  "devDependencies": {
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "tsx": "^4.20.3"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  }
+}

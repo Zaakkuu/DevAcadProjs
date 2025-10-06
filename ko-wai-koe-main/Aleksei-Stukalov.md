@@ -1,0 +1,1 @@
+I grew up in Bishkek, a capital city of a small Central Asian country called Kyrgyzstan. My family tree takes root in Eatern Europe, mostly modern time Ukrain and Russia. Hi, I am Aleksei.

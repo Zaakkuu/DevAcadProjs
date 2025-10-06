@@ -1,0 +1,6 @@
+{
+    "include": ["firstTestt.ts"],
+    "compilerOptions": {
+        "strict": true
+    }
+}

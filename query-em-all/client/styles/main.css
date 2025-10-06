@@ -1,0 +1,15 @@
+html {
+  font-family: monospace;
+  font-size: 2xl;
+}
+
+/* add your styles here! */
+
+.bod {
+  background: linear-gradient(to right, #dc2626 60%, white );
+  color: #333;
+}
+
+.error {
+  background-color: crimson;
+}
